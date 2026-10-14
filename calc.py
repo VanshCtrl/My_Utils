@@ -1,4 +1,4 @@
-while true:
+while True:
     num1 = float(input("Enter first Number: "))
     num2 = float(input("enter second Number:"))
     operation =(input("Choose your Operation:"))
