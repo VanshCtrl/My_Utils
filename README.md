@@ -36,4 +36,7 @@ Roadmap
 
 [x] Interactive JavaScript Calculator (Calculator.html)
 
-[ ]More Comming...
+[x] Interactive JavaScript Converter (Converter.html)
+
+[ ] More Coming...
+
