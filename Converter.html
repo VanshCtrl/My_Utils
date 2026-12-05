@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Van's Utilities - Unit Converter</title>
+  <link rel="stylesheet" href="converter.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Van's Unit Converter</h1>
+
+    <div class="converter-card">
+      <!-- Category / Pair Selector -->
+      <label for="conversionType" class="label">Select Conversion</label>
+      <select id="conversionType" class="select-box">
+        <option value="cm_in">Centimeters (cm) ↔ Inches (in)</option>
+        <option value="cm_m">Centimeters (cm) ↔ Meters (m)</option>
+        <option value="m_km">Meters (m) ↔ Kilometers (km)</option>
+        <option value="mb_gb">Megabytes (MB) ↔ Gigabytes (GB)</option>
+        <option value="usd_inr">US Dollars ($) ↔ Indian Rupees (₹)</option>
+        <option value="g_kg">Grams (g) ↔ Kilograms (kg)</option>
+      </select>
+
+      <!-- Two-Way Input Boxes -->
+      <div class="inputs-wrapper">
+        <div class="input-group">
+          <label id="labelFrom" for="inputFrom">Centimeters (cm)</label>
+          <input type="number" id="inputFrom" placeholder="0" step="any">
+        </div>
+
+        <button id="swapBtn" class="swap-btn" title="Swap Units">⇄</button>
+
+        <div class="input-group">
+          <label id="labelTo" for="inputTo">Inches (in)</label>
+          <input type="number" id="inputTo" placeholder="0" step="any">
+        </div>
+      </div>
+
+      <p id="formulaText" class="formula-hint">1 cm = 0.3937 in</p>
+      <button id="clearBtn" class="clear-btn">Clear</button>
+    </div>
+  </div>
+
+  <script src="converter.js"></script>
+</body>
+</html>
